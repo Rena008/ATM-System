@@ -4,7 +4,7 @@
     {
         static void Main()
             {
-                double balance = 10000000; // starting balance
+                double balance = 10000000; 
                 char choice = ' ';
 
                 // 5. Repeat Menu (While Loop)
